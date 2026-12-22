@@ -1,0 +1,8 @@
+# dsh-prism-ledger — 一个插件包，三个组件：个性化(prism) + 消耗(ledger) + 热力图(heatmap)
+- insert:
+    - id: prism-ledger
+      name: 'dsh-prism-ledger'
+    - id: prism-ledger-ledger
+      name: 'dsh-prism-ledger/ledger'
+    - id: prism-ledger-heatmap
+      name: 'dsh-prism-ledger/heatmap'

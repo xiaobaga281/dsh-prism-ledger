@@ -1,0 +1,77 @@
+{
+  "name": "dsh-prism-ledger",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "GPL-3.0-only",
+  "description": "DSH plugin bundle with three components: Personalization (prism skin: four dark/light palettes, switchable accents, pixel companions, fluid prism backdrop and synced chat backdrop), Spend (sidebar balance/off-peak row and Settings spend page with composition and 14-day trend), and Heatmap (daily usage heatmap under the composer).",
+  "icon": "./icon.svg",
+  "engines": {
+    "dsh": ">=0.2.2-rc.5 <0.4.0-0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./ledger": "./ledger/index.js",
+    "./ledger/locale/*.json": "./ledger/locale/*.json",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./client": "./client.js",
+    "./heatmap": "./heatmap/index.js",
+    "./heatmap/locale/*.json": "./heatmap/locale/*.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "ledger",
+    "heatmap",
+    "locale/*.json",
+    "icon.svg",
+    "LICENSE",
+    "LICENSE.third-party-mit",
+    "NOTICE",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-api-remotes",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-theme",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-settings-general",
+        "@deepseek-ai/dsh-client-ui-settings-account",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xiaobaga281/dsh-prism-ledger.git"
+  },
+  "bugs": {
+    "url": "https://github.com/xiaobaga281/dsh-prism-ledger/issues"
+  },
+  "author": "xiaobaga281",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "prism",
+    "theme",
+    "ledger",
+    "heatmap"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}

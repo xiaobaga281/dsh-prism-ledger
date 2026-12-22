@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Spend",
+    "description": "Local-only token usage ledger for each session, with the sidebar balance row and the Settings spend page: daily usage heatmap, composition, 14-day trend and daily detail."
+  }
+}
