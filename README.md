@@ -16,6 +16,10 @@ npm install dsh-prism-ledger
 
 插件清单包含在 `package.json` 的 `dsh` 字段中，入口见 `cordis.patch.yml`。
 
+## 灵感来源
+
+本项目的视觉与动效设计灵感来源于 [dsh-obsidian-prism](https://github.com/xzjhhh/dsh-obsidian-prism)。
+
 ## 许可
 
 GPL-3.0-only，第三方组件声明见 `THIRD_PARTY_NOTICES.md` 与 `NOTICE`。
