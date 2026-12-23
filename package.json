@@ -1,12 +1,12 @@
 {
   "name": "dsh-prism-ledger",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "type": "module",
   "license": "GPL-3.0-only",
   "description": "DSH plugin bundle with three components: Personalization (prism skin: four dark/light palettes, switchable accents, pixel companions, fluid prism backdrop and synced chat backdrop), Spend (sidebar balance/off-peak row and Settings spend page with composition and 14-day trend), and Heatmap (daily usage heatmap under the composer).",
   "icon": "./icon.svg",
   "engines": {
-    "dsh": ">=0.2.2-rc.5 <0.4.0-0"
+    "dsh": ">=0.3.0-rc.2 <0.5.0"
   },
   "exports": {
     ".": "./index.js",
