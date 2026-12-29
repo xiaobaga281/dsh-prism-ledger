@@ -2,6 +2,14 @@
 
 DSH 插件包：一个安装包含三个组件——个性化（Prism）、消耗（Spend）与热力图（Heatmap）。
 
+![dsh-prism-ledger 宣传图](docs/promo-01-hero.jpg)
+
+## 宣传图
+
+![Prism 个性化](docs/promo-02-prism.jpg)
+
+![Spend 用量账本](docs/promo-03-ledger.jpg)
+
 ## 功能
 
 - **个性化**：四套深浅配色、可切换强调色、光学磨砂材质、像素伙伴、首页流体色散与同步对话背景。
