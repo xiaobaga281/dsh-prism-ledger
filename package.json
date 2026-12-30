@@ -1,12 +1,12 @@
 {
   "name": "dsh-prism-ledger",
-  "version": "1.0.10",
+  "version": "1.0.11",
   "type": "module",
   "license": "GPL-3.0-only",
   "description": "DSH plugin bundle with three components: Personalization (prism skin: four dark/light palettes, switchable accents, optical frosted material, pixel companions, fluid prism backdrop and synced chat backdrop), Spend (sidebar balance/off-peak row and an official Account & Balance settings view with usage composition, 7-day/30-day/total/average/cache-hit metrics, daily usage heatmap, 14-day trend and low-balance reminder), and Heatmap (daily usage heatmap under the composer).",
   "icon": "./icon.svg",
   "engines": {
-    "dsh": ">=0.3.0-rc.2 <0.5.0"
+    "dsh": ">=0.4.0-rc.1"
   },
   "exports": {
     ".": "./index.js",
@@ -22,6 +22,7 @@
   },
   "files": [
     "index.js",
+    "splash.js",
     "client.js",
     "cordis.patch.yml",
     "ledger",
@@ -30,6 +31,8 @@
     "icon.svg",
     "screenshots.json",
     "docs",
+    "README.md",
+    "CHANGELOG.md",
     "LICENSE",
     "LICENSE.third-party-mit",
     "NOTICE",

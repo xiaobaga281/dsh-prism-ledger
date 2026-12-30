@@ -1,1 +1,9 @@
-{ "name": "dsh-prism-ledger-heatmap", "version": "0.1.0", "private": true, "main": "index.js", "exports": { ".": "./index.js" } }
+{
+  "name": "dsh-prism-ledger-heatmap",
+  "version": "1.0.11",
+  "private": true,
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  }
+}
