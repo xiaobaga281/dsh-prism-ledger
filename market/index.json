@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Prism Ledger",
+    "zh": "棱镜账本"
+  },
+  "plugins": [
+    {
+      "name": "dsh-prism-ledger",
+      "title": {
+        "en": "Prism Ledger",
+        "zh": "棱镜账本"
+      },
+      "description": {
+        "en": "Prism personalization, Spend usage ledger and daily usage Heatmap for DSH.",
+        "zh": "DSH 棱镜个性化皮肤、用量账本与每日热力图。"
+      },
+      "icon": "../icon.svg",
+      "author": "xiaobaga281",
+      "homepage": "https://github.com/xiaobaga281/dsh-prism-ledger",
+      "repository": {
+        "url": "https://github.com/xiaobaga281/dsh-prism-ledger"
+      },
+      "versions": [
+        {
+          "version": "1.0.12",
+          "publishTimestamp": 1798703957,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/xiaobaga281/dsh-prism-ledger",
+            "commit": "b40077eb02815e704a642a905c15fb68c44965cb"
+          },
+          "engines": {
+            "dsh": ">=0.4.0-rc.1"
+          }
+        }
+      ]
+    }
+  ]
+}
